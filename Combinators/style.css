@@ -1,0 +1,9 @@
+#mydiv{
+    border:2px solid black;
+}
+#mydiv p{
+    background-color:tomato;
+}
+#mydiv > div{
+    border: 2px solid cyan;
+}
