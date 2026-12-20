@@ -1,0 +1,20 @@
+#myinput{
+    font-size:2em;
+    margin-top:5px;
+}
+label{
+    font-size:1.5em;
+}
+#mysubmit{
+    background-color:rgb(219, 214, 214);
+    border-radius: 5px;
+    font-size:1.5em;
+    margin-top:10px;
+    padding:5px;
+}
+#mysubmit:hover{
+    background-color:white;
+    font-size:2em;
+    border-radius:5px;
+    padding:5px;
+}
