@@ -1,0 +1,10 @@
+div{
+    background-color:red;
+    width: 100px;
+    height: 100px;
+    display: inline-block;
+}
+span{
+    background-color:blue;
+    visibility: hidden;
+}
