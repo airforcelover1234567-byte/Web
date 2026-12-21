@@ -10,7 +10,7 @@ increase.onclick=function(){
 }
 decrease.onclick=function(){
     num--;
-    label.textContent=`${num}`
+    label.textContent=`${num}`;
 }
 reset.onclick=function(){
     num=0;
