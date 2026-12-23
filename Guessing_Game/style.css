@@ -24,3 +24,8 @@ div{
     padding:7px;
     border-radius:7px;
 }
+.ends{
+    text-align:center;
+    font-size:2em;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
