@@ -27,3 +27,53 @@
     font-size:1.4em;
     padding:3px;
 }
+#button{
+    margin-top:20px;
+    text-align:Center;
+}
+.buttons{
+    padding:4px;
+    font-size:2em;
+    border-radius:10px;
+    margin:4px;
+}
+#button1{
+    background-color:rgb(243, 172, 172);
+}
+#button1:hover{
+    background-color:red;
+    padding:6px;
+    font-size:2.1em;
+}
+#button2{
+    background-color: rgb(245, 245, 185);
+}
+#button2:hover{
+    background-color:yellow;
+    padding:6px;
+    font-size:2.1em;
+}
+#button3{
+    background-color:rgb(190, 190, 255);
+}
+#button3:hover{
+    background-color:blue;
+    padding:6px;
+    font-size:2.1em;
+}
+#button4{
+    background-color:rgb(197, 255, 197);
+}
+#button4:hover{
+    background-color:greenyellow;
+    padding:6px;
+    font-size:2.1em;
+}
+#button5{
+    background-color:rgb(252, 227, 182);
+}
+#button5:hover{
+    background-color:orange;
+    padding:6px;
+    font-size:2.1em;
+}
