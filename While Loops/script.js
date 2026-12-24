@@ -1,5 +1,7 @@
 let username="";
-while(username===""){
+let i=0;
+while(username==="" && i<=6){
     console.log("You did not enter your name");
+    i++;
 }
-cpnsole.log(`Hello ${username}`);
+console.log(`Hello ${username}`);
