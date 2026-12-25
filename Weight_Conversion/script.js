@@ -9,14 +9,16 @@ const last=document.getElementById("last");
 
 let weight;
 
-function kg(weight){
-    last.textContent=`${weight} kg`;
-}
-
 submit.onclick=function(){
     weight=Number(input.value);
     if(weight<=0){
         last.textContent="Weight cannot be less than or equal to 0";
     }
 }
-button1.onclick=kg(weight)
+button1.onclick=function(){
+    last.textContent=`${weight} kg`;
+}
+button2.onlick=function(){
+    weight=weight*1000;
+    last.textContent=`${weight} g`;
+}
