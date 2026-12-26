@@ -1,0 +1,16 @@
+#title{
+    text-align:center;
+    font-size:3em;
+    border:2px dotted rgb(68, 66, 66);
+    border-radius:8px;
+    background-color:rgb(206, 206, 206);
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+#images{
+    text-align:center;
+    margin-top:50px;
+}
+.image{
+    height:100;
+    width:100;
+}
