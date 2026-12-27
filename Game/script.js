@@ -1,68 +1,69 @@
-const mscore=document.getElementById("mscore");
-const cscore=document.getElementById("cscore");
-let my_score=0;
-let cpu_score=0;
+const mscore = document.getElementById("mscore");
+const cscore = document.getElementById("cscore");
+let my_score = 0;
+let cpu_score = 0;
 
-const selection=document.getElementById("picking");
-const last=document.getElementById("last");
+const selection = document.getElementById("picking");
+const last = document.getElementById("last");
 
-const button1=document.getElementById("button1");
-const button2=document.getElementById("button2");
-const button3=document.getElementById("button3");
-const startbutton=document.getElementById("startbutton");
-let detection=0;
+const button1 = document.getElementById("button1");
+const button2 = document.getElementById("button2");
+const button3 = document.getElementById("button3");
+const startbutton = document.getElementById("startbutton");
 
-const cpu_choice=Math.floor(Math.random()*3)+1;
-
-function winlose(choice,cpu_choice){
-    switch (choice){
+function winlose(choice, cpu_choice) {
+    switch (choice) {
         case 1:
-            switch (cpu_choice){
+            switch (cpu_choice) {
                 case 1:
-                    selection.textContent="The computer played rock";
-                    last.textContent="Draw";
+                    selection.textContent = "The computer played rock";
+                    last.textContent = "Draw";
                     break;
                 case 2:
-                    selection.textContent="The computer played paper";
-                    last.textContent="Computer Won";
+                    selection.textContent = "The computer played paper";
+                    last.textContent = "Computer Won";
                     cpu_score++;
                     break;
                 case 3:
-                    selection.textContent="The computer played scissors";
-                    last.textContent="You won";
+                    selection.textContent = "The computer played scissors";
+                    last.textContent = "You won";
             }
     }
 }
 
-button1.onclick=function(){
-    selection.textContent="You have played rock";
-    detection=1;
-}
-button2.onclick=function(){
-    selection.textContent="You have played paper";
-    detection=2;
-}
-button3.onclick=function(){
-    selection.textContent="You have played scissors";
-    detection=3;
-}
+startbutton.onclick = function () {
+    selection.textContent = "Pick the action you want to play";
+    let cpu_choice = Math.floor(Math.random() * 3) + 1;
+    let detection = 0;
 
-startbutton.onclick=function(){
-    selection.textContent="Pick the action you want to play";
+    button1.onclick = function () {
+        selection.textContent = "You have played rock";
+        detection = 1;
+    }
+    button2.onclick = function () {
+        selection.textContent = "You have played paper";
+        detection = 2;
+    }
+    button3.onclick = function () {
+        selection.textContent = "You have played scissors";
+        detection = 3;
+    }
 
-    let i=3;
-    last.textContent=i;
-    const timer=setInterval(function(){
+
+    let i = 3;
+    last.textContent = i;
+    const timer = setInterval(function () {
         i--;
-        if(detection==0){
-            last.textContent="You have not chosen anything";
+        if (detection == 0) {
+            last.textContent = "You have not chosen anything";
         }
-        if(i>=0){
-            last.textContent=i;
+        if (i >= 0) {
+            last.textContent = i;
         }
-        else{
+        else {
             clearInterval(timer);
         }
-    },1000);
+    }, 1000);
 }
 console.log(detection);
+console.log(cpu_choice);
