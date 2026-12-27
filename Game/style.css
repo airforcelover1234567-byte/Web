@@ -25,3 +25,15 @@
     font-size:1.5em;
     font-family:Verdana, Geneva, Tahoma, sans-serif;
 }
+#m{
+    background-color:rgb(255, 175, 175);
+    border-radius:5px;
+    padding:8px;
+    box-shadow:2px 2px 2px;
+}
+#c{
+    background-color:rgb(170, 170, 255);
+    border-radius:5px;
+    padding:8px;
+    box-shadow:2px 2px 2px;
+}
