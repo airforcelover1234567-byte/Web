@@ -29,7 +29,7 @@ function winlose(choice, cpu_choice) {
                     selection.textContent = "The computer played scissors";
                     last.textContent = "You won";
                     my_score++;
-                    mcscore = textContent = `Your Score: ${my_score}`;
+                    mscore.textContent = `Your Score: ${my_score}`;
                     break;
             }
             break;
@@ -39,7 +39,7 @@ function winlose(choice, cpu_choice) {
                     selection.textContent = "The computer played rock";
                     last.textContent = "You won";
                     my_score++;
-                    mcscore = textContent = `Your Score: ${my_score}`;
+                    mscore.textContent = `Your Score: ${my_score}`;
                     break;
                 case 2:
                     selection.textContent = "The computer played paper";
@@ -49,7 +49,7 @@ function winlose(choice, cpu_choice) {
                     selection.textContent = "The computer played scissors";
                     last.textContent = "You lost";
                     cpu_score++;
-                    mcscore = textContent = `CPU Score: ${cpu_score}`;
+                    cscore.textContent = `CPU Score: ${cpu_score}`;
                     break;
             }
             break;
@@ -59,13 +59,13 @@ function winlose(choice, cpu_choice) {
                     selection.textContent = "The computer played rock";
                     last.textContent = "You lost";
                     cpu_score++;
-                    cscore = textContent = `CPU Score: ${cpu_Score}`;
+                    cscore.textContent = `CPU Score: ${cpu_score}`;
                     break;
                 case 2:
                     selection.textContent = "The computer played paper";
                     last.textContent = "You won";
                     my_score++;
-                    mscore.textContent = `Your Score: ${my_score}`
+                    mscore.textContent = `Your Score: ${my_score}`;
                     break;
                 case 3:
                     selection.textContent = "The computer played scissors";
