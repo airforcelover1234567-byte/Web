@@ -17,7 +17,7 @@ const cpu_choice=Math.floor(Math.random()*3)+1;
 function winlose(choice,cpu_choice){
     switch (choice){
         case 1:
-            
+            s
     }
 }
 
