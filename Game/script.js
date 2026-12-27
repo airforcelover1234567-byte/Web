@@ -11,7 +11,6 @@ const button2=document.getElementById("button2");
 const button3=document.getElementById("button3");
 const startbutton=document.getElementById("startbutton");
 let detection=0;
-const FINAL_DETECTION=detection;
 
 
 startbutton.onclick=function(){
@@ -34,7 +33,7 @@ startbutton.onclick=function(){
     last.textContent=i;
     const timer=setInterval(function(){
         i--;
-        if(FINAL_DETECTION==0){
+        if(detection==0){
             last.textContent="You have not chosen anything";
         }
         if(i>=0){
