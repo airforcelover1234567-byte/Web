@@ -59,10 +59,14 @@
 #start{
     text-align:center;
     margin-top:50px;
-    box-shadow: 2px 2px 2px;
 }
 #startbutton{
     font-size: 1.5em;
     padding:6px;
     border-radius:6px;
+    box-shadow: 2px 2px 2px;
+}
+#startbutton:hover{
+    padding:7px;
+    font-size:1.6em;
 }
