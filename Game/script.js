@@ -83,14 +83,17 @@ startbutton.onclick = function () {
     button1.onclick = function () {
         selection.textContent = "You have played rock";
         detection = 1;
+        winlose(detection,cpu_choice);
     }
     button2.onclick = function () {
         selection.textContent = "You have played paper";
         detection = 2;
+        winlose(detection,cpu_choice);
     }
     button3.onclick = function () {
         selection.textContent = "You have played scissors";
         detection = 3;
+        winlose(detection,cpu_choice);
     }
 
 
