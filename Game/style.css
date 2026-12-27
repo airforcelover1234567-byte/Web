@@ -9,6 +9,7 @@
 #images{
     text-align:center;
     margin-top:50px;
+    display:flex;
 }
 .image{
     height:100;
@@ -36,4 +37,8 @@
     border-radius:5px;
     padding:8px;
     box-shadow:2px 2px 2px;
+}
+.divs{
+    height:300px;
+    width:250px;
 }
