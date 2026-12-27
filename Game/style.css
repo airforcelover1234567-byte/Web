@@ -47,14 +47,16 @@
     box-shadow:2px 2px 2px;
 }
 #picking{
-    font-size:2em;
+    font-size:2.4em;
     text-align:center;
     font-family:'Times New Roman', Times, serif;
+    text-shadow: 1px 1px 1px;
 }
 #last{
-    font-size:2em;
+    font-size:3em;
     text-align:center;
     font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-top:50px;
 }
 #start{
     text-align:center;
@@ -67,6 +69,6 @@
     box-shadow: 2px 2px 2px;
 }
 #startbutton:hover{
-    padding:7px;
-    font-size:1.6em;
+    padding:8px;
+    font-size:1.7em;
 }
