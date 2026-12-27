@@ -11,6 +11,7 @@ const button2=document.getElementById("button2");
 const button3=document.getElementById("button3");
 const startbutton=document.getElementById("startbutton");
 let detection=0;
+const FINAL_DETECTION=detection;
 
 
 startbutton.onclick=function(){
