@@ -1,6 +1,6 @@
 #title{
     text-align:center;
-    font-size:3em;
+    font-size:2em;
     border:2px dotted rgb(68, 66, 66);
     border-radius:8px;
     background-color:rgb(206, 206, 206);
@@ -45,4 +45,9 @@
 }
 .divs{
     box-shadow:2px 2px 2px;
+}
+#picking{
+    font-size:2em;
+    text-align:center;
+    font-family:'Times New Roman', Times, serif;
 }
