@@ -17,25 +17,38 @@ const cpu_choice=Math.floor(Math.random()*3)+1;
 function winlose(choice,cpu_choice){
     switch (choice){
         case 1:
-            s
+            switch (cpu_choice){
+                case 1:
+                    selection.textContent="The computer played rock";
+                    last.textContent="Draw";
+                    break;
+                case 2:
+                    selection.textContent="The computer played paper";
+                    last.textContent="Computer Won";
+                    cpu_score++;
+                    break;
+                case 3:
+                    selection.textContent="The computer played scissors";
+                    last.textContent="You won";
+            }
     }
+}
+
+button1.onclick=function(){
+    selection.textContent="You have played rock";
+    detection=1;
+}
+button2.onclick=function(){
+    selection.textContent="You have played paper";
+    detection=2;
+}
+button3.onclick=function(){
+    selection.textContent="You have played scissors";
+    detection=3;
 }
 
 startbutton.onclick=function(){
     selection.textContent="Pick the action you want to play";
-
-    button1.onclick=function(){
-        selection.textContent="You have played rock";
-        detection=1;
-    }
-    button2.onclick=function(){
-        selection.textContent="You have played paper";
-        detection=2;
-    }
-    button3.onclick=function(){
-        selection.textContent="You have played scissors";
-        detection=3;
-    }
 
     let i=3;
     last.textContent=i;
@@ -52,3 +65,4 @@ startbutton.onclick=function(){
         }
     },1000);
 }
+console.log(detection);
