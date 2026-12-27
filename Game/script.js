@@ -23,10 +23,54 @@ function winlose(choice, cpu_choice) {
                     selection.textContent = "The computer played paper";
                     last.textContent = "Computer Won";
                     cpu_score++;
+                    cscore.textContent = `CPU Score: ${cpu_score}`;
                     break;
                 case 3:
                     selection.textContent = "The computer played scissors";
                     last.textContent = "You won";
+                    my_score++;
+                    mcscore = textContent = `Your Score: ${my_score}`;
+                    break;
+            }
+            break;
+        case 2:
+            switch (cpu_choice) {
+                case 1:
+                    selection.textContent = "The computer played rock";
+                    last.textContent = "You won";
+                    my_score++;
+                    mcscore = textContent = `Your Score: ${my_score}`;
+                    break;
+                case 2:
+                    selection.textContent = "The computer played paper";
+                    last.textContent = "Draw";
+                    break;
+                case 3:
+                    selection.textContent = "The computer played scissors";
+                    last.textContent = "You lost";
+                    cpu_score++;
+                    mcscore = textContent = `CPU Score: ${cpu_score}`;
+                    break;
+            }
+            break;
+        case 3:
+            switch (cpu_choice) {
+                case 1:
+                    selection.textContent = "The computer played rock";
+                    last.textContent = "You lost";
+                    cpu_score++;
+                    cscore = textContent = `CPU Score: ${cpu_Score}`;
+                    break;
+                case 2:
+                    selection.textContent = "The computer played paper";
+                    last.textContent = "You won";
+                    my_score++;
+                    mscore.textContent = `Your Score: ${my_score}`
+                    break;
+                case 3:
+                    selection.textContent = "The computer played scissors";
+                    last.textContent = "Draw";
+                    break;
             }
     }
 }
@@ -34,7 +78,7 @@ function winlose(choice, cpu_choice) {
 startbutton.onclick = function () {
     selection.textContent = "Pick the action you want to play";
     let cpu_choice = Math.floor(Math.random() * 3) + 1;
-    let detection = 0;
+    let detection;
 
     button1.onclick = function () {
         selection.textContent = "You have played rock";
@@ -65,5 +109,3 @@ startbutton.onclick = function () {
         }
     }, 1000);
 }
-console.log(detection);
-console.log(cpu_choice);
