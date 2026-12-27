@@ -34,6 +34,9 @@ startbutton.onclick=function(){
     last.textContent=i;
     const timer=setInterval(function(){
         i--;
+        if(FINAL_DETECTION==0){
+            last.textContent="You have not chosen anything";
+        }
         if(i>=0){
             last.textContent=i;
         }
