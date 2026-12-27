@@ -10,9 +10,24 @@ const button1=document.getElementById("button1");
 const button2=document.getElementById("button2");
 const button3=document.getElementById("button3");
 const startbutton=document.getElementById("startbutton");
+let detection=0;
+
 
 startbutton.onclick=function(){
     selection.textContent="Pick the action you want to play";
+
+    button1.onclick=function(){
+        selection.textContent="You have played rock";
+        detection=1;
+    }
+    button2.onclick=function(){
+        selection.textContent="You have played paper";
+        detection=2;
+    }
+    button3.onclick=function(){
+        selection.textContent="You have played scissors";
+        detection=3;
+    }
 
     let i=3;
     last.textContent=i;
