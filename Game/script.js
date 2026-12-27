@@ -11,7 +11,15 @@ const button2=document.getElementById("button2");
 const button3=document.getElementById("button3");
 const startbutton=document.getElementById("startbutton");
 let detection=0;
-let first_choice=[]
+
+const cpu_choice=Math.floor(Math.random()*3)+1;
+
+function winlose(choice,cpu_choice){
+    switch (choice){
+        case 1:
+            
+    }
+}
 
 startbutton.onclick=function(){
     selection.textContent="Pick the action you want to play";
@@ -19,17 +27,14 @@ startbutton.onclick=function(){
     button1.onclick=function(){
         selection.textContent="You have played rock";
         detection=1;
-        first_choice.push(detection);
     }
     button2.onclick=function(){
         selection.textContent="You have played paper";
         detection=2;
-        first_choice.push(detection);
     }
     button3.onclick=function(){
         selection.textContent="You have played scissors";
         detection=3;
-        first_choice.push(detection);
     }
 
     let i=3;
@@ -47,4 +52,3 @@ startbutton.onclick=function(){
         }
     },1000);
 }
-console.log(first_choice);
