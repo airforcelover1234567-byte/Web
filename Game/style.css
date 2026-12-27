@@ -13,8 +13,8 @@
     gap:20px;
 }
 .image{
-    height:20em;;
-    width:50%;
+    height:250px;
+    width: 300px;
 }
 #header{
     display:flex;
@@ -38,4 +38,8 @@
     border-radius:5px;
     padding:8px;
     box-shadow:2px 2px 2px;
+}
+.buttons:hover{
+    height:270px;
+    width:330px;
 }
