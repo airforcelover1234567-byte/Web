@@ -1,0 +1,18 @@
+h1{
+    text-align:center;
+}
+.navbar ul{
+    list-style-type:none;
+    background-color:lightblue;
+    padding:0px;
+    margin:none;
+    display:flex;
+    gap:16px;
+}
+.navbar a{
+    color:white;
+    text-decoration:none;
+    padding:15px;
+    display:block;
+    text-align:center;
+}
