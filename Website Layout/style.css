@@ -1,0 +1,28 @@
+header{
+    background-color:lightgrey;
+    text-align:center;
+}
+nav{
+    background-color:rgb(238, 176, 166);
+    height:50px;
+}
+body{
+    margin:0px;
+}
+aside{
+    width:20%;
+    float:left;
+    padding:10px;
+}
+section{
+    width:40%;
+    float:left;
+    padding:10px;
+}
+article{
+    width:40%;
+    padding:10px;
+}
+*{
+    box-sizing:border-box;
+}
