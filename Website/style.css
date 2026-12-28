@@ -52,3 +52,13 @@ body{
     font-size:1.3em;
     padding-top:2px;
 }
+#cones{
+    text-align:right;
+}
+#origi p{
+    float:left;
+}
+#cones img{
+    height:100px;
+    width:100px;
+}
